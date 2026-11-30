@@ -11,3 +11,5 @@ Investigation 1 offers discovery rankings by lift or confidence. Investigation 2
 The retail split is a retrospective teaching demonstration: Week 4 already explored this extract. Recurring customers and selected histories also limit generalization. Later-period recurrence is not evidence of a causal promotion effect.
 
 Finish with a qualified evidence memo. All activities are formative; this lecture introduces no new assignment or deadline. External readings are optional and annotated in the notebook. Week 6 moves from product baskets to document features.
+
+For the separate **A1 association-rule analysis**, use the [current assignment overview](../../assignments/README.md). The starter supplies the familiar computations; deadlines will be announced separately.

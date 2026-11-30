@@ -6,4 +6,4 @@ Three substantial readings support 10–15-minute independent reading/reflection
 
 Compare a median/MAD baseline with Isolation Forest on the same retail customer IDs, inspect five cases, and distinguish review priority from verified errors. A small synthetic comparison introduces local density; retail LOF is optional. Finish with an evidence table and a qualified review recommendation.
 
-Review Week 2's RFM definitions and representation sensitivity. All classroom tasks are formative. The [draft A1 brief](Assignment_01_Data_Readiness.md) consolidates the first three lectures for instructor review; actual release and deadline are announced separately. Optional further readings include an interactive Isolation Forest explorer and visual algorithm comparisons.
+Review Week 2's RFM definitions and representation sensitivity. All classroom tasks are formative. The earlier anomaly assignment draft is retired; see the [current assignment overview](../../assignments/README.md) for the Week 5 and Week 7 tasks. Optional further readings include an interactive Isolation Forest explorer and visual algorithm comparisons.
