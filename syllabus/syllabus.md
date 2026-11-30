@@ -1,5 +1,7 @@
 # Advanced Data Mining
 
+**Assignment preparation update, 2026-11-30:** the current [two supported briefs](../assignments/README.md) follow Week 5 rules and Week 7 retrieval. Deadlines and course-grade weights will be confirmed separately. The original institutional assessment wording below still describes four equally weighted assignments and is retained pending administrative reconciliation; do not transfer its 25% weights to the new two-package briefs.
+
 This Master-level course has eleven lectures and builds on Neural Architectures and Representation Learning. Materials combine conceptual explanations, visual demonstrations, guided Python experiments, and critical interpretation. Calendar dates and assignment deadlines will be announced separately.
 
 ## Course sequence
