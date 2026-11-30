@@ -1,0 +1,25 @@
+{
+  "version": "week07-query-plan-2026-11-28",
+  "queries": [
+    {"query_id":"d01","split":"development","text":"energy storage","group":"storage"},
+    {"query_id":"d02","split":"development","text":"storing electricity for later use","group":"storage"},
+    {"query_id":"d03","split":"development","text":"computer virus","group":"computer"},
+    {"query_id":"d04","split":"development","text":"malicious software that copies itself between machines","group":"computer"},
+    {"query_id":"d05","split":"development","text":"public transport","group":"travel"},
+    {"query_id":"d06","split":"development","text":"ways to travel around a city without a private car","group":"travel"},
+    {"query_id":"d07","split":"development","text":"DNA","group":"inheritance"},
+    {"query_id":"d08","split":"development","text":"instructions inherited by living organisms","group":"inheritance"},
+    {"query_id":"d09","split":"development","text":"bank","group":"specificity"},
+    {"query_id":"d10","split":"development","text":"central bank interest rate","group":"specificity"},
+    {"query_id":"d11","split":"development","text":"treating bacterial infections","group":"health"},
+    {"query_id":"d12","split":"development","text":"preventing infectious disease through vaccination","group":"health"},
+    {"query_id":"d13","split":"development","text":"the and or","group":"diagnostic"},
+    {"query_id":"d14","split":"development","text":"ZXQJ7492","group":"diagnostic"},
+    {"query_id":"e01","split":"evaluation","text":"converting sunlight into electrical power","need":"Explain solar electricity generation."},
+    {"query_id":"e02","split":"evaluation","text":"rail services that run at much higher speeds than ordinary trains","need":"Explain high-speed passenger rail."},
+    {"query_id":"e03","split":"evaluation","text":"how a price level increases across an economy","need":"Explain economy-wide price inflation."},
+    {"query_id":"e04","split":"evaluation","text":"software used to organize and retrieve stored records","need":"Explain databases or software managing stored records."},
+    {"query_id":"e05","split":"evaluation","text":"communities of organisms interacting with their physical environment","need":"Explain ecosystems and organism–environment interaction."},
+    {"query_id":"e06","split":"evaluation","text":"gravity so strong that light cannot escape","need":"Explain black holes and escape of light."}
+  ]
+}
