@@ -12,6 +12,7 @@ Master-level course of eleven lectures on discovering and critically evaluating 
 | 4 | [Association rules beyond popularity](weeks/04/Week_04_Association_Rules_Beyond_Popularity.ipynb) | Review observation units and baselines; no earlier notebook outputs are required. |
 | 5 | [Rules and fresh evidence](weeks/05/Week_05_Rules_Fresh_Evidence.ipynb) | Review support, confidence, lift, and the difference between selecting a rule and checking it. |
 | 6 | [Documents, retrieval, and topics](weeks/06/Week_06_Documents_Retrieval_Topics.ipynb) | Start with the visual matrix example; review feature representations and cosine similarity. |
+| 7 | [Embeddings, retrieval, and evidence](weeks/07/Week_07_Embeddings_Retrieval_Evidence.ipynb) | Begin with the illustrated vector/search examples; review passage usefulness and cosine similarity. |
 
 ## Local setup
 
@@ -34,13 +35,16 @@ Click your session below, connect to a CPU runtime, and choose **Runtime → Run
 - [Open Week 4 in Colab](https://colab.research.google.com/github/rrfhwn/advanced-data-mining-course/blob/main/weeks/04/Week_04_Association_Rules_Beyond_Popularity.ipynb)
 - [Open Week 5 in Colab](https://colab.research.google.com/github/rrfhwn/advanced-data-mining-course/blob/main/weeks/05/Week_05_Rules_Fresh_Evidence.ipynb)
 - [Open Week 6 in Colab](https://colab.research.google.com/github/rrfhwn/advanced-data-mining-course/blob/main/weeks/06/Week_06_Documents_Retrieval_Topics.ipynb)
+- [Open Week 7 in Colab](https://colab.research.google.com/github/rrfhwn/advanced-data-mining-course/blob/main/weeks/07/Week_07_Embeddings_Retrieval_Evidence.ipynb)
 
 ## Study and assessment
 
 Each notebook includes a core classroom path, guided experiments, a short reading path, and optional extensions. Weekly TODOs and reports are formative preparation, not additional graded assignments. Four practical assignments contribute 25% each; the overall passing score is 60%. A [draft A1 brief](weeks/03/Assignment_01_Data_Readiness.md) consolidates the initial lectures; use the instructor's confirmed release instructions and deadline, not a draft planning window. Later briefs will be supplied progressively. See the [syllabus](syllabus/syllabus.md).
 
-Weeks 1–6 alternate three 10–15-minute reading-and-reflection windows with independent experiments. Attempt the written checkpoints before opening their self-checks. Choose one route in each practical investigation; the other route is an extension. Weeks 5–6 put visual starters before the main explanations. External resources are optional; the notebook's explanations and experiments are self-contained. Weeks 4–6 introduce no new assessed submission; use only explicitly released briefs for assignment requirements.
+Weeks 1–6 alternate three 10–15-minute reading-and-reflection windows with independent experiments. Attempt the written checkpoints before opening their self-checks. Choose one route in each practical investigation; the other route is an extension. Week 7 expands the independent windows to 15–20 minutes each, including reflection. Weeks 5–7 put visual starters before the main explanations. External resources are optional; the notebook's explanations and experiments are self-contained. Weeks 4–7 introduce no new assessed submission; use only explicitly released briefs for assignment requirements.
 
 The supplied retail data is an attributed adaptation under CC BY 4.0. See [data provenance and limitations](data/README.md). Always distinguish observations from interpretations, and preserve the assumptions used to obtain a result.
 
 Week 6 uses a separate [Wikipedia teaching snapshot](data/WIKIPEDIA_CORPUS.md), attributed to Wikipedia contributors under CC BY-SA 4.0. It loads automatically with a bundled/cache copy, verified download, or identical embedded fallback. Retain document IDs, source links, attribution, and license information when reusing it.
+
+Week 7 adds [prepared retrieval vectors and a query bank](data/WEEK07_RETRIEVAL.md) for the same attributed corpus. The notebook loads everything automatically; the core needs no model installation or weight download. Its proposed relevance judgments and missing-label bounds support a small, inspectable teaching comparison.

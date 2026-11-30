@@ -1,0 +1,302 @@
+{
+  "version": "week07-teaching-pool-2026-11-28",
+  "status": "Preparation-authored teaching judgments for instructor review; not independent expert consensus.",
+  "view": "short",
+  "pool": "Union of top five lexical and dense results for each frozen evaluation query on the shared first-80-word text view.",
+  "criteria": {
+    "2": "Passage directly explains the requested concept/mechanism at introductory level.",
+    "1": "Passage offers a specific supporting mechanism, physical/economic context, or useful contrast but does not directly answer the need.",
+    "0": "Passage lacks useful evidence for this need under the declared scope; incidental words or general subject proximity alone are insufficient."
+  },
+  "unknown_policy": "An absent query/document pair is unjudged. Do not silently convert absence into zero. Use precision/RR bounds when the cutoff exposes absent pairs.",
+  "judgment_basis": "Read the exact 80-word passage. Titles aid display; neither selection themes, model scores, nor later/full article text define a label. Rationales are proposals that students may challenge with passage evidence.",
+  "limitations": [
+    "Only the pooled candidates are judged; unseen relevant documents can exist.",
+    "All queries, labels and rankings are exposed during this lesson and cannot be reused as an untouched later test.",
+    "Single preparation-authored judgment per pair; subjectivity is explored explicitly."
+  ],
+  "judgments": [
+    {
+      "query_id": "e01",
+      "doc_id": "enwiki:113728",
+      "grade": 1,
+      "rationale": "Alternative electricity-generation mechanism using heat from the crust; context for generation."
+    },
+    {
+      "query_id": "e01",
+      "doc_id": "enwiki:19174720",
+      "grade": 0,
+      "rationale": "Describes electrochemical delivery of electric power; the passage gives no solar conversion mechanism."
+    },
+    {
+      "query_id": "e01",
+      "doc_id": "enwiki:22153",
+      "grade": 1,
+      "rationale": "Alternative electricity-generation mechanism using nuclear reactions."
+    },
+    {
+      "query_id": "e01",
+      "doc_id": "enwiki:24130",
+      "grade": 1,
+      "rationale": "Describes retaining and converting energy for later use, providing downstream context."
+    },
+    {
+      "query_id": "e01",
+      "doc_id": "enwiki:24544",
+      "grade": 0,
+      "rationale": "Converts sunlight to chemical energy in organisms, a different requested output and process."
+    },
+    {
+      "query_id": "e01",
+      "doc_id": "enwiki:25784",
+      "grade": 1,
+      "rationale": "Names solar energy among renewable sources and discusses electrification; lacks solar conversion detail."
+    },
+    {
+      "query_id": "e01",
+      "doc_id": "enwiki:26751",
+      "grade": 1,
+      "rationale": "Explains the radiation source that solar technology uses; contextual rather than a generation explanation."
+    },
+    {
+      "query_id": "e01",
+      "doc_id": "enwiki:277289",
+      "grade": 1,
+      "rationale": "Alternative electricity-generation mechanism using turbines."
+    },
+    {
+      "query_id": "e01",
+      "doc_id": "enwiki:27743",
+      "grade": 2,
+      "rationale": "Connects sunlight to solar electricity, active techniques and photovoltaic systems in the supplied passage."
+    },
+    {
+      "query_id": "e02",
+      "doc_id": "enwiki:14567",
+      "grade": 0,
+      "rationale": "Discusses cross-border exchange; services is an incidental lexical overlap."
+    },
+    {
+      "query_id": "e02",
+      "doc_id": "enwiki:18361733",
+      "grade": 1,
+      "rationale": "Describes urban rail systems; background on rail types rather than high-speed intercity travel."
+    },
+    {
+      "query_id": "e02",
+      "doc_id": "enwiki:25715",
+      "grade": 1,
+      "rationale": "Defines rail transport and mentions potentially high speed but does not explain the specialized high-speed system."
+    },
+    {
+      "query_id": "e02",
+      "doc_id": "enwiki:279350",
+      "grade": 1,
+      "rationale": "Names electric rail vehicles; contextual vehicle classification."
+    },
+    {
+      "query_id": "e02",
+      "doc_id": "enwiki:30733",
+      "grade": 1,
+      "rationale": "Explains street-level rail and light rail, useful contrast to the requested train type."
+    },
+    {
+      "query_id": "e02",
+      "doc_id": "enwiki:4146",
+      "grade": 0,
+      "rationale": "Describes road vehicles and passenger capacity rather than high-speed rail."
+    },
+    {
+      "query_id": "e02",
+      "doc_id": "enwiki:50378",
+      "grade": 2,
+      "rationale": "Directly defines trains significantly faster than traditional rail and gives speed thresholds and dedicated-track context."
+    },
+    {
+      "query_id": "e03",
+      "doc_id": "enwiki:21171721",
+      "grade": 0,
+      "rationale": "Concerns ocean level changes; level and increase are lexical overlaps."
+    },
+    {
+      "query_id": "e03",
+      "doc_id": "enwiki:29664",
+      "grade": 1,
+      "rationale": "Explains prices for particular goods, useful background for distinguishing economy-wide inflation."
+    },
+    {
+      "query_id": "e03",
+      "doc_id": "enwiki:31666505",
+      "grade": 0,
+      "rationale": "Concerns material reuse and resource flows rather than price levels."
+    },
+    {
+      "query_id": "e03",
+      "doc_id": "enwiki:38286",
+      "grade": 2,
+      "rationale": "Defines increases in average prices, measurement with price indexes and purchasing-power effects."
+    },
+    {
+      "query_id": "e03",
+      "doc_id": "enwiki:4715992",
+      "grade": 1,
+      "rationale": "Discusses price changes through competition, background at the product/firm level."
+    },
+    {
+      "query_id": "e03",
+      "doc_id": "enwiki:48852",
+      "grade": 1,
+      "rationale": "Explains price signals and markets; related economic background."
+    },
+    {
+      "query_id": "e03",
+      "doc_id": "enwiki:9223",
+      "grade": 1,
+      "rationale": "Distinguishes microeconomic and macroeconomic scope; background for the economy-wide question."
+    },
+    {
+      "query_id": "e04",
+      "doc_id": "enwiki:1164",
+      "grade": 0,
+      "rationale": "Describes broad computational capabilities and applications rather than stored-record management."
+    },
+    {
+      "query_id": "e04",
+      "doc_id": "enwiki:15271",
+      "grade": 1,
+      "rationale": "Defines identifying resources relevant to a need; explains retrieval tasks rather than database management."
+    },
+    {
+      "query_id": "e04",
+      "doc_id": "enwiki:42253",
+      "grade": 0,
+      "rationale": "Focuses on extracting patterns and knowledge, a different task from organizing and retrieving stored records."
+    },
+    {
+      "query_id": "e04",
+      "doc_id": "enwiki:7398",
+      "grade": 0,
+      "rationale": "Concerns protection from threats rather than record organization."
+    },
+    {
+      "query_id": "e04",
+      "doc_id": "enwiki:775",
+      "grade": 0,
+      "rationale": "Defines instructions and computation generally; does not explain stored-record management."
+    },
+    {
+      "query_id": "e04",
+      "doc_id": "enwiki:7878457",
+      "grade": 0,
+      "rationale": "Defines a general computing machine and system components."
+    },
+    {
+      "query_id": "e04",
+      "doc_id": "enwiki:8377",
+      "grade": 2,
+      "rationale": "Defines an organized data collection and DBMS software interacting with users and applications and administering the database."
+    },
+    {
+      "query_id": "e04",
+      "doc_id": "enwiki:8519",
+      "grade": 1,
+      "rationale": "Explains organization, storage and efficient access in memory; a supporting mechanism rather than database software."
+    },
+    {
+      "query_id": "e05",
+      "doc_id": "enwiki:12266",
+      "grade": 0,
+      "rationale": "Explains inheritance and variation rather than organism–environment communities."
+    },
+    {
+      "query_id": "e05",
+      "doc_id": "enwiki:145772",
+      "grade": 1,
+      "rationale": "Explains feeding relationships within an ecological community, a narrower supporting structure."
+    },
+    {
+      "query_id": "e05",
+      "doc_id": "enwiki:28431",
+      "grade": 0,
+      "rationale": "Physical investigation of space is unrelated to ecological interaction in this need."
+    },
+    {
+      "query_id": "e05",
+      "doc_id": "enwiki:4230",
+      "grade": 0,
+      "rationale": "Explains cellular structure and functions rather than communities and their environment."
+    },
+    {
+      "query_id": "e05",
+      "doc_id": "enwiki:46212943",
+      "grade": 0,
+      "rationale": "Describes design of settlements and infrastructure; environment is an incidental overlap."
+    },
+    {
+      "query_id": "e05",
+      "doc_id": "enwiki:9028799",
+      "grade": 1,
+      "rationale": "Connects organisms to habitats and nutrient recycling, a specific ecological example."
+    },
+    {
+      "query_id": "e05",
+      "doc_id": "enwiki:942048",
+      "grade": 1,
+      "rationale": "Explains organisms fitting their environment through evolution, a supporting process."
+    },
+    {
+      "query_id": "e05",
+      "doc_id": "enwiki:9630",
+      "grade": 2,
+      "rationale": "Directly describes interactions between organisms and environments at community and ecosystem scales."
+    },
+    {
+      "query_id": "e05",
+      "doc_id": "enwiki:9632",
+      "grade": 2,
+      "rationale": "Directly defines interacting organisms/environment, nutrient cycles and energy flows."
+    },
+    {
+      "query_id": "e06",
+      "doc_id": "enwiki:19694",
+      "grade": 0,
+      "rationale": "Discusses a planet and its surface gravity rather than a light-trapping object."
+    },
+    {
+      "query_id": "e06",
+      "doc_id": "enwiki:26751",
+      "grade": 0,
+      "rationale": "Describes solar plasma and radiation rather than preventing light escape."
+    },
+    {
+      "query_id": "e06",
+      "doc_id": "enwiki:26808",
+      "grade": 1,
+      "rationale": "Describes luminous plasma held by gravity, useful stellar background."
+    },
+    {
+      "query_id": "e06",
+      "doc_id": "enwiki:27680",
+      "grade": 1,
+      "rationale": "Mentions collapse into black holes as a possible remnant; formation context rather than escape of light."
+    },
+    {
+      "query_id": "e06",
+      "doc_id": "enwiki:28431",
+      "grade": 0,
+      "rationale": "Discusses investigation of space rather than gravitational trapping."
+    },
+    {
+      "query_id": "e06",
+      "doc_id": "enwiki:38579",
+      "grade": 1,
+      "rationale": "Describes gravitational attraction and formation of cosmic structures, supporting physical background."
+    },
+    {
+      "query_id": "e06",
+      "doc_id": "enwiki:4650",
+      "grade": 2,
+      "rationale": "Directly states that compactness/gravity prevents light escape and introduces the event horizon."
+    }
+  ]
+}
