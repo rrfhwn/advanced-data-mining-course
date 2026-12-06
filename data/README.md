@@ -44,3 +44,7 @@ These are optional candidates, not dependencies of Weeks 1–2.
 ## Week 7 retrieval features
 
 The [prepared retrieval guide](WEEK07_RETRIEVAL.md) documents genuine pinned document/query embeddings for the Wikipedia snapshot, the shared 80-word text policy, token-limit diagnostics, and proposed pooled relevance judgments. The notebook loads the verified bundle automatically, including an identical embedded fallback. No model installation or manual file preparation is required for students.
+
+## Week 8 article-link graph
+
+The [graph guide](WEEK08_GRAPH.md) documents the saved directed links in the same Wikipedia snapshot, degree/betweenness/PageRank conventions, and reciprocal/reverse policy comparisons. The unchanged attributed corpus loads automatically; all selected articles remain present even when an edge filter creates isolates.
