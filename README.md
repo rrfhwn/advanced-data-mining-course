@@ -13,6 +13,7 @@ Master-level course of eleven lectures on discovering and critically evaluating 
 | 5 | [Rules and fresh evidence](weeks/05/Week_05_Rules_Fresh_Evidence.ipynb) | Review support, confidence, lift, and the difference between selecting a rule and checking it. |
 | 6 | [Documents, retrieval, and topics](weeks/06/Week_06_Documents_Retrieval_Topics.ipynb) | Start with the visual matrix example; review feature representations and cosine similarity. |
 | 7 | [Embeddings, retrieval, and evidence](weeks/07/Week_07_Embeddings_Retrieval_Evidence.ipynb) | Begin with the illustrated vector/search examples; review passage usefulness and cosine similarity. |
+| 8 | [Graphs, links, and importance](weeks/08/Week_08_Graphs_Links_Importance.ipynb) | Begin with graph/direction visuals; review stable article IDs and the difference between text similarity and an observed link. |
 
 ## Local setup
 
@@ -36,15 +37,18 @@ Click your session below, connect to a CPU runtime, and choose **Runtime → Run
 - [Open Week 5 in Colab](https://colab.research.google.com/github/rrfhwn/advanced-data-mining-course/blob/main/weeks/05/Week_05_Rules_Fresh_Evidence.ipynb)
 - [Open Week 6 in Colab](https://colab.research.google.com/github/rrfhwn/advanced-data-mining-course/blob/main/weeks/06/Week_06_Documents_Retrieval_Topics.ipynb)
 - [Open Week 7 in Colab](https://colab.research.google.com/github/rrfhwn/advanced-data-mining-course/blob/main/weeks/07/Week_07_Embeddings_Retrieval_Evidence.ipynb)
+- [Open Week 8 in Colab](https://colab.research.google.com/github/rrfhwn/advanced-data-mining-course/blob/main/weeks/08/Week_08_Graphs_Links_Importance.ipynb)
 
 ## Study and assessment
 
 Each notebook includes a core classroom path, guided experiments, a short reading path, and optional extensions. Weekly TODOs and reports are formative preparation, not additional graded assignments. The [two assignment packages](assignments/README.md) follow Week 5 association rules and Week 7 retrieval, with working starter notebooks and optional extensions. Deadlines, course-grade weights and submission instructions will be confirmed separately; the overall passing score remains 60%. See the [syllabus](syllabus/syllabus.md).
 
-Weeks 1–6 alternate three 10–15-minute reading-and-reflection windows with independent experiments. Attempt the written checkpoints before opening their self-checks. Choose one route in each practical investigation; the other route is an extension. Week 7 expands the independent windows to 15–20 minutes each, including reflection. Weeks 5–7 put visual starters before the main explanations. External resources are optional; the notebook's explanations and experiments are self-contained. Use the separate assignment briefs for assessed requirements; weekly practice remains formative.
+Weeks 1–6 alternate three 10–15-minute reading-and-reflection windows with independent experiments. Attempt the written checkpoints before opening their self-checks. Choose one route in each practical investigation; the other route is an extension. Weeks 7–8 use independent windows of 15–20 minutes each, including reflection. Weeks 5–8 put visual starters before the main explanations. External resources are optional; the notebook's explanations and experiments are self-contained. Use the separate assignment briefs for assessed requirements; weekly practice remains formative.
 
 The supplied retail data is an attributed adaptation under CC BY 4.0. See [data provenance and limitations](data/README.md). Always distinguish observations from interpretations, and preserve the assumptions used to obtain a result.
 
 Week 6 uses a separate [Wikipedia teaching snapshot](data/WIKIPEDIA_CORPUS.md), attributed to Wikipedia contributors under CC BY-SA 4.0. It loads automatically with a bundled/cache copy, verified download, or identical embedded fallback. Retain document IDs, source links, attribution, and license information when reusing it.
 
 Week 7 adds [prepared retrieval vectors and a query bank](data/WEEK07_RETRIEVAL.md) for the same attributed corpus. The notebook loads everything automatically; the core needs no model installation or weight download. Its proposed relevance judgments and missing-label bounds support a small, inspectable teaching comparison.
+
+Week 8 reuses the corpus’s [saved article links](data/WEEK08_GRAPH.md) for graph construction, centrality and an edge-policy challenge. The same 120 IDs remain present, including isolates created by a filter. All graph work remains formative.
